@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "NIVA",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "NIVA",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "niva",
+  "description": "NIVA (Nexus India Vision &amp; Assistance) is a healthcare discovery platform designed to help people find doctors, hospitals, clinics, diagnostic centres, and healthcare services easily. Our vision is to make healthcare information more accessible, connected, and convenient for everyone."
+}
