@@ -1,5 +1,9 @@
 <!DOCTYPE html>
-<html lang="en"><head><<link rel="manifest" href="manifest.json">meta charset="utf-8">
+<html lang="en">
+<head>
+<link rel="manifest" href="./manifest.json">
+<meta charset="utf-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dr. NIVA</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
@@ -177,4 +181,17 @@ function ext(q){var t=T[L],e=encodeURIComponent;return '<div class="card"><p cla
 $("sv").onclick=function(){S.name=$("nm").value.trim();S.city=$("pc").value.trim();S.lang=L=$("lg").value;sv();ui()};
 $("clr").onclick=function(){S={name:"",city:"",lang:L,saved:[]};sv();ui()};
 ld();ui();
-</script></body></html>
+</script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("NIVA Service Worker registered"))
+      .catch(error => console.error(error));
+  });
+}
+</script>
+
+</body>
+</html>
