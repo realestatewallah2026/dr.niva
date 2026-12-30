@@ -1,9 +1,0 @@
-## Project Naming History
-
-The project was initially named "Dr. Health Nova".
-
-During development, ChatGPT was asked to suggest alternative project names. Several suggestions were provided, and the project creator personally selected "NIVA" from those suggestions.
-
-NIVA stands for "Nexus India Vision & Assistance".
-
-The final name was selected by the project creator with AI-assisted brainstorming.
