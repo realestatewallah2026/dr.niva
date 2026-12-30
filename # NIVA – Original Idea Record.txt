@@ -1,9 +1,0 @@
-# NIVA – Original Idea Record
-
-**Project Name:** NIVA (Nexus India Vision & Assistance)
-
-**Idea Origin:** November 2026
-
-NIVA ka initial concept November 2026 mein socha gaya tha. Is project ka objective ek healthcare discovery website banana hai, jahan users healthcare-related information aur resources explore kar sakein.
-
-**Note:** This is a retrospective record of the project idea, written on 26 December 2026.
