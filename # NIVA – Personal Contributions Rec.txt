@@ -1,0 +1,23 @@
+# NIVA – Personal Contributions Record
+
+**Project Name:** NIVA (Nexus India Vision & Assistance)
+
+**Personal Contributions:**
+
+1. Developed the original NIVA project concept in November 2026.
+2. Initially considered the project name Dr. Health Nova.
+3. Selected NIVA from AI-generated name suggestions.
+4. Chose the full form Nexus India Vision & Assistance.
+5. Decided the project's healthcare discovery purpose.
+6. Used AI assistance to generate initial website code and design ideas.
+7. Reviewed and modified parts of the AI-assisted code.
+8. Selected and adopted the AI-assisted NIVA logo.
+9. Created and managed the project's GitHub repository.
+10. Uploaded project files and published the website using GitHub Pages.
+11. Maintained project backups and development records.
+
+**AI Assistance Disclosure:**
+
+AI tools assisted with parts of the code and logo creation. This record distinguishes the project creator's contributions from AI-assisted elements.
+
+**Record Prepared On:** 26 December 2026

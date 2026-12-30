@@ -1,0 +1,18 @@
+# NIVA – Development Activity Record
+
+**Project:** NIVA (Nexus India Vision & Assistance)
+
+**Development Timeline:**
+
+- November 2026: Initial NIVA project idea.
+- 21 December 2026: Initial project files uploaded to GitHub.
+- 25 December 2026: Website updates, logo integration, footer and PWA-related files added or updated.
+- 26 December 2026: Project evidence records and updated source code backup prepared.
+
+**Website:** https://realestatewallah2026.github.io/dr.niva/
+
+**GitHub Repository:** https://github.com/realestatewallah2026/dr.niva
+
+This record summarizes the development activity based on the available project records.
+
+**Record Prepared On:** 26 December 2026
